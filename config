@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[branch "20260309"]
+	vscode-merge-base = origin/20260309
+	remote = origin
+	merge = refs/heads/20260309
+[remote "origin"]
+	url = https://github.com/Loki414/buoi-6-bai-tap.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
